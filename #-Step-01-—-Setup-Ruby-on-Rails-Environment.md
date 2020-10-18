@@ -77,3 +77,30 @@ Set Ruby v2.7.1 as the default version for all login shells.
 ```
 rbenv global 2.7.1
 ```
+
+Check the Ruby version.
+
+```
+$ ruby -v
+```
+
+Install the bundler.
+
+```
+$ gem install bundler
+```
+<br>
+
+## Install Rails
+
+Use gem install rails command to install the latest stable release of Rails.
+
+```
+$ gem install rails
+```
+
+Check the Rails version.
+
+```
+$ rails -v
+```
