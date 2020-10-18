@@ -104,3 +104,10 @@ Check the Rails version.
 ```
 $ rails -v
 ```
+
+Install dependencies for postgreSQL
+
+```
+$ sudo apt-get install postgresql
+$ sudo apt-get install libpq-dev
+```
