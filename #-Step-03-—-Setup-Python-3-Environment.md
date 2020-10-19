@@ -40,4 +40,29 @@ $ sudo apt install -y build-essential libssl-dev libffi-dev python3-dev
 ```
 <br>
 
+## Setting Up a Virtual Environment
 
+Virtual environments enable users to have an isolated space on  server for Python projects, ensuring that each projects can have its own set of dependencies that won’t disrupt any of your other projects.
+
+Setting up a programming environment provides greater control over Python projects and over how different versions of packages are handled. This is especially important when working with third-party packages.
+
+You can set up as many Python programming environments as you would like. Each environment is basically a directory or folder on your server that has a few scripts in it to make it act as an environment.
+
+While there are a few ways to achieve a programming environment in Python, we’ll be using the <code><b>venv</b></code> module here, which is part of the standard Python 3 library. Let’s install venv by typing:
+
+```
+$ sudo apt install -y python3-venv
+```
+
+Or pipenv:
+
+```
+$ pip3 install pipenv
+```
+
+With this installed, users are ready to create environments. Let’s either choose which directory to put Python programming environments in, or create a new directory with <code><b>mkdir</b></code>, as in:
+
+```
+$ mkdir todolist
+$ cd todolist
+``` 
