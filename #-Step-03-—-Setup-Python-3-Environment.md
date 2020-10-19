@@ -72,3 +72,29 @@ Once in the directory where the environments lives in, create an environment by 
 ```
 $ python3 -m venv todolist
 ```
+
+Essentially, <code><b>pyvenv<b><code> sets up a new directory that contains a few items which we can view with the ls command:
+
+```
+$ ls todolist
+```
+```
+Output
+bin include lib lib64 pyvenv.cfg share
+```
+
+Together, these files work to make sure projects are isolated from the broader context of the server, so that system files and project files don’t mix. This is good practice for version control and to ensure that each projects has access to the particular packages that it needs. Python Wheels, a built-package format for Python that can speed up your software production by reducing the number of times to compile, will be in the Ubuntu 20.04 share directory.
+
+To use this environment, users need to activate it, which can be achieved by typing the following command that calls the activate script:
+
+```
+$ source my_env/bin/activate
+```
+
+Command prompt will now be prefixed with the name the environment, in this case it is called todolist. Depending on what version of Debian Linux, the prefix may appear somewhat differently, but the name of the environment in parentheses should be the first thing one the line:
+
+```
+(todolist) sammy@ubuntu:~/environments$
+```
+
+This prefix lets user know that the environment todolist is currently active, meaning that when user create programs here they will use only this particular environment’s settings and packages.
