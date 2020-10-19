@@ -66,3 +66,9 @@ With this installed, users are ready to create environments. Let’s either choo
 $ mkdir todolist
 $ cd todolist
 ``` 
+
+Once in the directory where the environments lives in, create an environment by running the following command:
+
+```
+$ python3 -m venv todolist
+```
