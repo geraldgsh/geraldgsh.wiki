@@ -13,3 +13,5 @@ $ sudo npm install -g expo-cli
 2. React Native Tool
 3. React/React Native/Redux snippets
 4. Material Icon Theme
+
+## Android SDK
