@@ -18,3 +18,9 @@ $ sudo npm install -g expo-cli
 
 1. Install Android 10 in SDK manager
 2. Install Pixel 4 XL in AVD manager
+
+To create an mobile app
+
+```
+expo init <App name>
+```
