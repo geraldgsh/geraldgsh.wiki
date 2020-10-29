@@ -40,7 +40,8 @@ Android devices can only be used for debugging apps if your computer is "authori
 3. Reconnect the device:
    - The device will prompt you to agree to connect the computer. You must confirm it.
 4. The computer is now authorized for debugging!
-
+<br>
 ```
 sudo apt update && sudo apt install android-sdk
+sudo apt-get update && sudo apt-get autoremove && sudo apt-get autoclean
 ```
