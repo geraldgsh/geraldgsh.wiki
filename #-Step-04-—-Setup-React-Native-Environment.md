@@ -17,7 +17,7 @@ $ sudo npm install -g expo-cli
 ## Android SDK
 
 1. Install Android 10 in SDK manager
-2. Install Pixel 4 XL in AVD manager
+2. Install Pixel 3a in AVD manager
 
 To create an mobile app
 
